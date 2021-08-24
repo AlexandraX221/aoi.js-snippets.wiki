@@ -14,3 +14,6 @@ i create some modification can i get support?
 
 If i have some fixes, can i upload in github?
 - Yes, but we need time to check fixes, but if we upload, We will indicate your authorship in the list of changes!
+
+This extension supported by AOI.JS Developers?
+- No, But our team support extension!
